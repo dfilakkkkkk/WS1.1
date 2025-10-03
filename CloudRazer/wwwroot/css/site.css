@@ -1,0 +1,103 @@
+﻿html {
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
+}
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+/*$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$   COMPUTER CODE CSS    $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$*/
+@media (min-width:600px) {
+    body {
+        margin-bottom: 60px;
+        background-image: url("../Images/bg1.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+}
+@media (min-width: 600px) {
+    .container1 {
+        height: 100px;
+        width: 100px;
+        max-height: 800px;
+        max-width: 1280px;
+        min-height: 600px;
+        min-width: 1000px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        margin: 0 auto;
+        flex-direction: row;
+    }
+}
+
+
+/*$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$     PHONE CODE CSS     $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$*/
+
+@media (max-width:600px) {
+    body {
+        margin-bottom: 60px;
+        background-image: url("../Images/bg2.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+}
+.border {
+height: 369px;
+width: 290px;
+background: transparent;
+border-radius: 10px;
+transition: border 1s;
+position: relative;
+border: 1px solid white;
+}
+.card {
+    height: 379px;
+    width: 300px;
+    background: grey;
+    border-radius: 10px;
+    transition: background 0.8s;
+    overflow: hidden;
+    background: black;
+    box-shadow: 0 70px 63px -60px;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+    position: relative;
+}
+.card3 {
+    height: 800px;
+    width: 1500px;
+    opacity: 65%;
+    background: grey;
+    border-radius: 10px;
+    display: absolute;
+}
+.cardbg1 {
+    width: fit-content;
+    height: fit-content;
+    opacity: 50%;
+    background-image: url('../Images/bgfade.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+h2 {
+font-family: 'Helvetica Neue',' Helvetica', 'Arial', 'sans-serif';
+color: white;
+margin: 20px;
+opacity: 0;
+transition: opacity 1s;
+}
+
+
+
+
+
+
+
+
+
+/*############################################################################################*/
